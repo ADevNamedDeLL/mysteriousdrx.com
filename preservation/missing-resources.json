@@ -1,0 +1,176 @@
+[
+  {
+    "url": "http://mysteriousdrx.com/url(",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com//",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/audio/ivy_league.mp3",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio/",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/audio/jockocracy.mp3",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio/",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/audio/sweatshop.mp3",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio/",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/images/to_use/Explode-05-june.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio/",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/images/to_use/black.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio/",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/images/to_use/dr_x_animation_1.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio/",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/images/to_use/drx_banner_animation.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio/",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/images/to_use/explosion_e0.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio/",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/ivy_league.mp3",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/jockocracy.mp3",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/sweatshop.mp3",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/audio/url(",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio/",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/images/to_use/Explode-05-june.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/images/to_use/black.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/images/to_use/dr_x_animation_1.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/images/to_use/drx_banner_animation.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/images/to_use/explosion_e0.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio",
+    "depth": 1
+  },
+  {
+    "url": "http://mysteriousdrx.com:80/url(",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://mysteriousdrx.com:80/audio",
+    "depth": 1
+  },
+  {
+    "url": "http://www.mysteriousdrx.com/url(",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.mysteriousdrx.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.mysteriousdrx.com:80/audio/ivy_league.mp3",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.mysteriousdrx.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.mysteriousdrx.com:80/audio/jockocracy.mp3",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.mysteriousdrx.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.mysteriousdrx.com:80/audio/sweatshop.mp3",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.mysteriousdrx.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.mysteriousdrx.com:80/images/to_use/Explode-05-june.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.mysteriousdrx.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.mysteriousdrx.com:80/images/to_use/black.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.mysteriousdrx.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.mysteriousdrx.com:80/images/to_use/dr_x_animation_1.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.mysteriousdrx.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.mysteriousdrx.com:80/images/to_use/drx_banner_animation.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.mysteriousdrx.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.mysteriousdrx.com:80/images/to_use/explosion_e0.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.mysteriousdrx.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.mysteriousdrx.com:80/url(",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.mysteriousdrx.com:80/",
+    "depth": 1
+  }
+]
