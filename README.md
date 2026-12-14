@@ -4,7 +4,7 @@
 
 A preservation-focused reconstruction of the archived **Mysterious Dr. X** website, captured on February 8, 2016.
 
-**Click <a href="https://example.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
+**Click <a href="https://adevnameddell.github.io/mysteriousdrx.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
 This project preserves the original site's content, animated GIF artwork, audio recordings, and black-and-red visual identity. The page layout has been adjusted only to make the material easier to read.
 
